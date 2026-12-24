@@ -2,7 +2,9 @@
 import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 
-const API = 'http://localhost:5000/api';
+import API_BASE_URL from '../api/api';
+
+const API = `${API_BASE_URL}/api`;
 
 function WorkerProfile() {
   const { id } = useParams();

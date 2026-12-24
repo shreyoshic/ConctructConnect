@@ -3,7 +3,9 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import logo from '../assets/construction-logo.png';
 
-const API = 'http://localhost:5000/api';
+import API_BASE_URL from '../api/api';
+
+const API = `${API_BASE_URL}/api`;
 
 function Navbar({ theme, changeTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);

@@ -1,7 +1,9 @@
 
 import { useEffect, useState } from 'react';
 
-const API = 'http://localhost:5000/api/projects';
+import API_BASE_URL from '../api/api';
+
+const API = `${API_BASE_URL}/api/projects`;
 
 function Projects() {
   const [showForm, setShowForm] = useState(false);
@@ -109,7 +111,7 @@ const currentUser = JSON.parse(localStorage.getItem('user') || 'null');
   setApplicationStatus('');
 
   try {
-    const response = await fetch('http://localhost:5000/api/requests', {
+    const response = await fetch(`${API_BASE_URL}/api/requests`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

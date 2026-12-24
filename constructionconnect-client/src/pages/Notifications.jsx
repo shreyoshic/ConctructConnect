@@ -1,12 +1,15 @@
 
 import { useEffect, useState } from 'react';
+import API_BASE_URL from '../api/api';
 
 function Notifications() {
   const [notifications, setNotifications] = useState([]);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
 
-  const API = 'http://localhost:5000/api';
+  
+
+  const API = `${API_BASE_URL}/api`;
 
   async function loadNotifications() {
     const token = localStorage.getItem('token');

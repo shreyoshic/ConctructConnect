@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
+import API_BASE_URL from '../api/api';
 
 function Search() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -22,7 +23,7 @@ function Search() {
           return;
         }
 
-        const response = await fetch('http://localhost:5000/api/profiles', {
+        const response = await fetch(`${API_BASE_URL}/api/profiles`, {
           headers: {
             Authorization: `Bearer ${token}`
           }

@@ -1,7 +1,8 @@
 
 import { useEffect, useState } from 'react';
+import API_BASE_URL from '../api/api';
 
-const API = 'http://localhost:5000/api';
+  const API = `${API_BASE_URL}/api`;
 
 function Requests() {
   const [requests, setRequests] = useState([]);
